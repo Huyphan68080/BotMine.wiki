@@ -98,10 +98,10 @@ Mở file `frontend/index.html` bằng bất kỳ trình duyệt web nào.
 
 | Tham số | Chức năng | Định dạng mẫu |
 | :--- | :--- | :--- |
-| **IP Máy chủ** | Địa chỉ máy chủ Minecraft cần kết nối | `soravn.xyz` hoặc `localhost` |
+| **IP Máy chủ** | Địa chỉ máy chủ Minecraft cần kết nối | `mc.server.com` hoặc `localhost` |
 | **Cổng (Port)** | Cổng kết nối game TCP | `25565` hoặc `54321` |
-| **Tên người dùng** | Tên nhân vật hiển thị trong game | `Dua_116` (3-16 ký tự) |
-| **Mật khẩu** | Mật khẩu dùng cho `/login` AuthMe | `123456` |
+| **Tên người dùng** | Tên nhân vật hiển thị trong game | `BotPlayer` (3-16 ký tự) |
+| **Mật khẩu** | Mật khẩu dùng cho `/login` AuthMe | `your_password` |
 | **Xác thực** | Loại tài khoản kết nối | `Offline` (Cracked) hoặc `Microsoft` |
 
 ---
