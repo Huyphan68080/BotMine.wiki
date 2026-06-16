@@ -31,4 +31,3 @@ Chào mừng bạn đến với Wiki chính thức của **BotMine Client** – 
   <b>© 2026 Huy Phan. All rights reserved.</b><br>
   <sub>Sản phẩm được tối ưu hóa và phát triển bởi Huy Phan.</sub>
 </p>
-```
