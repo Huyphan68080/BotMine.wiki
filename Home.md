@@ -32,6 +32,3 @@ Chào mừng bạn đến với Wiki chính thức của **BotMine Client** – 
   <sub>Sản phẩm được tối ưu hóa và phát triển bởi Huy Phan.</sub>
 </p>
 ```
-
----
-
